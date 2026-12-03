@@ -9,4 +9,6 @@ Medical device design projects from UBC Biomedical Engineering. Each case study 
 
 <img src="figures/elaxis_mvp.jpg" width="640" alt="Elaxis minimum viable product: 555-timer stimulation circuit on a breadboard and reusable TENS electrode array">
 
+See also [technical and professional experience](research-and-technical-work/) (Dassault Systèmes SOLIDWORKS internship, EA SPORTS motion capture, athletics).
+
 All projects were team-based. Each case study states my own contributions. Course reports are summarised rather than reproduced, and no test-participant images or identifying details are included.
