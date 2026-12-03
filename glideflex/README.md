@@ -64,3 +64,5 @@ The EMG results are simulated, and the functional test used adults without CP. T
 - Risk assessment table, appendix, editing.
 
 Teammates led the CAD, 3D printing and assembly, the EMG signal processing and the final concept drawing.
+
+**Team:** Henri Kim Godbout, Sophia Liau, Josh Njongwe, Jack Walton and Ella Zhang.

@@ -79,3 +79,5 @@ Amplify the output to ~50 V with an adequate power source, move the circuit to a
 - Identification of the critical functions, circuit verification testing, and the FMEA risk table.
 
 The team designed and assembled the circuit, ran the electrode and life-cycle analyses, and edited the video together.
+
+**Team (Group B-1):** Simon Chan, Adeola Desalu, Henri Kim Godbout, Charlene Leung and Andrew Li.
