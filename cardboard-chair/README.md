@@ -56,4 +56,8 @@ The final design combined the top-ranked slit assembly with the mini basketball 
 - A tighter nesting layout to use less cardboard; we used almost the whole sheet.
 - Cut with a template or a cutting machine instead of freehand along traced lines, for cleaner slots.
 
+## My contribution
+
+We had no fixed roles: all six of us worked together on every stage, from stakeholder needs and sketching to scoring, cutting and building the prototype.
+
 **Team:** Sungho Ahn, Kevish Bhojraz, Aclan Budak, Henri Kim Godbout, Sam Marcal and Seamus Murphy.
